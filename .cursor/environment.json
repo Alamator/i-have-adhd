@@ -1,0 +1,5 @@
+{
+  "name": "i-have-adhd",
+  "user": "ubuntu",
+  "install": "sudo env PATH=\"$PATH\" npm install -g @anthropic-ai/claude-code"
+}
